@@ -1,3 +1,5 @@
+
+
 ## react-native-circular-picker (WIP)
 
 Apple Card circular picker component in react native.
@@ -29,7 +31,7 @@ export default () => {
   const handleChange = (v) => setPrice((v * 20).toFixed(0));
 
   return (
-    <CicularPicker
+    <CircularPicker
       size={400}
       steps={[15, 40, 70, 100]}
       gradients={{
